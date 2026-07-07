@@ -19,49 +19,47 @@ Picture generated using **Google Gemini**, with a hippopotamus added to the orig
 
 This manual explains, step by step, how to sign up for Google Gemini and use it to add a hippopotamus to an existing picture.
 
-## Step 1: Sign up for Google Gemini
+## Step 1: Sign up / Sign in to Google Gemini
 
 1. Open your browser and go to **https://gemini.google.com**.
 2. Click **Sign in** in the top-right corner.
-3. If you already have a Google account, log in with it. If not, click **"Create account"** and follow Google's sign-up steps (name, birthday, email/username, password).
-4. After signing in, you may see a short welcome/onboarding screen introducing Gemini's features — click through it.
-5. You'll land on the main Gemini chat screen, ready to start a new conversation.
+3. If you already have a Google account, choose it from the account picker. If not, click **"Use another account" → "Create account"** and follow Google's sign-up steps (name, birthday, email/username, password).
+4. Google will show your list of signed-out accounts to choose from (or let you add a new one).
+5. Once signed in, you'll land on the main Gemini chat screen, ready to start a new conversation.
 
 ![](screenshot-signup.png)
-*(Screenshot: the Gemini sign-in screen)*
+*(Screenshot: the Google account picker used to sign in to Gemini)*
 
-## Step 2: Start a New Chat and Upload the Picture
+## Step 2: Upload the Picture and Ask Gemini to Add the Hippopotamus
 
-1. Click **"New chat"** in the left sidebar (or the pencil/new-chat icon).
-2. Click the **"+" (Insert assets)** icon in the message box.
-3. Select **"Upload files"** and choose the picture template you downloaded from the exam link (`picture-template.jpeg`).
-4. Wait for the image thumbnail to appear in the message box, confirming the upload succeeded.
+1. Start a new chat and upload the picture template downloaded from the exam link.
+2. Type an instruction asking Gemini to add a hippopotamus, for example:
+   > "add a Hippopotamus to this picture"
+3. Gemini generates a first attempt. In this case, the first attempt added a hippo to a *different, unrelated water scene* rather than into the uploaded shepherd picture, and a second attempt edited the correct picture but only rearranged a wooden post/photo panel — without actually adding a hippo yet.
 
-![](screenshot-upload.png)
-*(Screenshot: uploading the picture into the chat)*
+![](screenshot-prompt.png)
+*(Screenshot: the chat showing the initial prompt and Gemini's first — inaccurate — attempts)*
 
 Here is the original picture before editing:
 
 ![](picture-template-original.jpeg)
 
-## Step 3: Ask Gemini to Add the Hippopotamus
+## Step 3: Refine the Prompt Until the Result Is Correct
 
-1. In the message box, next to the uploaded image, type a clear instruction, for example:
-   > "Add a realistic hippopotamus lying in a mud puddle in this picture, keeping the rest of the scene (mountains, lake, cows, sheep, man, dog) unchanged."
-2. Press **Enter** or click the **send** button.
-3. Gemini will generate an edited version of the image with the hippopotamus added. This usually takes just a few seconds to about a minute.
+AI image edits don't always get it right on the first try — refining your prompt is a normal part of the process.
 
-![](screenshot-prompt.png)
-*(Screenshot: the prompt asking Gemini to add the hippopotamus)*
-
-## Step 4: Review and Download the Result
-
-1. Once the image is generated, click on it to view it full-size.
-2. If the result isn't satisfactory, you can ask Gemini to regenerate it or refine it further (e.g., "make the hippopotamus bigger" or "move it closer to the shepherd").
-3. When you're happy with the result, hover over the image and click the **download icon** to save it to your computer.
+1. When the result isn't what you wanted, reply with a clearer, more specific instruction. For example, after Gemini only modified the photo panel instead of adding an animal:
+   > "not a photo pannel add real hippo in an enviroment"
+2. Gemini then generated a new version with an actual hippopotamus lying in a mud puddle in the grass, in front of the shepherd and his animals — matching the original scene correctly this time.
+3. Review the result carefully. If it's still not right, keep giving more specific feedback (mention exact placement, size, or pose) until the picture matches what you need.
 
 ![](screenshot-result.png)
-*(Screenshot: the final generated image inside Gemini)*
+*(Screenshot: the follow-up prompt correcting Gemini, and the resulting image with the hippo correctly added)*
+
+## Step 4: Download the Final Result
+
+1. Once satisfied with the generated image, hover over it and click the **download icon** to save it to your computer.
+2. Insert the saved image into your `answer.md` file for Task 1.
 
 Here is the final result with the hippopotamus added:
 
@@ -71,12 +69,12 @@ Here is the final result with the hippopotamus added:
 
 | Step | Action |
 |---|---|
-| 1 | Sign up / sign in at gemini.google.com |
-| 2 | Start a new chat and upload the original picture |
-| 3 | Type a prompt asking Gemini to add a hippopotamus |
-| 4 | Review and download the edited picture |
+| 1 | Sign in to gemini.google.com with a Google account |
+| 2 | Upload the original picture and ask Gemini to add a hippopotamus |
+| 3 | Refine the prompt if the first attempt is wrong (as happened here — it took two corrections) |
+| 4 | Download the final, correct image |
 
-**Note:** Replace the placeholder screenshot files (`screenshot-signup.png`, `screenshot-upload.png`, `screenshot-prompt.png`, `screenshot-result.png`) with your own real screenshots of the process before final submission.
+**Note:** This manual documents the actual back-and-forth used to produce the Task 1 image — the first two attempts didn't add a real hippo, and it took a more specific follow-up prompt to get the correct result.
 
 ---
 
